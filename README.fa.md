@@ -1,7 +1,7 @@
 <div dir="rtl" align="right">
 
 <p align="center">
-  <img src="docs/hero.svg" alt="SnapLink — کوتاه‌کننده لینک سرورلس روی کلودفلر" width="100%" />
+  <img src="docs/banner.svg" alt="SnapLink — کوتاه‌کننده لینک سرورلس روی کلودفلر" width="100%" />
 </p>
 
 # SnapLink — کوتاه‌کننده لینک، سازنده QR و آمارگیر زنده روی کلودفلر

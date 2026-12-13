@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/hero.svg" alt="SnapLink — Serverless Edge URL Shortener" width="100%" />
+<img src="docs/banner.svg" alt="SnapLink — Serverless Edge URL Shortener" width="100%" />
 
 <br />
 
